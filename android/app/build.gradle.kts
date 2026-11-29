@@ -27,7 +27,7 @@ android {
     buildTypes {
         debug {
             // Para emulador local: https://10.0.2.2/tumor/ o URL HTTPS de pruebas
-            buildConfigField("String", "BASE_URL", "\"https://tumor.hospital.local/api/\"")
+            buildConfigField("String", "BASE_URL", "http://192.168.1.107/tmama/"https://tumor.hospital.local/api/\"")
         }
         release {
             isMinifyEnabled = true

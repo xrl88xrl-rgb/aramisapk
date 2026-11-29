@@ -177,7 +177,7 @@ class RecurrenceRiskCalculator @Inject constructor() {
         if (edad != null) {
             when {
                 edad < 35 -> factores.add(FactorRiesgoAplicado("Edad joven", "$edad años (< 35)", 1.5))
-                edad in 35..39 -> factores.add(FactorRiesgoAplicado("Edad joven", "$edad años (35–39)", 1.25))
+                edad in 35..39 -> factores.add(FactorRiesgoAplicado("Edad joven", "$edad años (35-39)", 1.25))
             }
         }
 

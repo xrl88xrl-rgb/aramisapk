@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Atkinson+Hyperlegible+Next:wght@400;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#0d141b;color:#dce3ed;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "inverse-primary": "#3f6376", "on-primary": "#0a3445", "inverse-on-surface": "#2a3139", "surface-container-highest": "#2e353d", "secondary-container": "#ad0051", "tertiary-fixed-dim": "#81d1f0", "on-surface-variant": "#c1c7cc", "surface-container-low": "#151c24", "outline": "#8b9196", "on-error-container": "#ffdad6", "error": "#ffb4ab", "on-secondary-container": "#ffbbca", "secondary-fixed": "#ffd9e0", "on-tertiary": "#003544", "outline-variant": "#41484c", "on-surface": "#dce3ed", "on-secondary-fixed-variant": "#8f0042", "on-secondary": "#66002d", "secondary-fixed-dim": "#ffb1c3", "surface-container-high": "#242b32", "tertiary-fixed": "#b9eaff", "on-secondary-fixed": "#3f0019", "surface-tint": "#a7cce1", "tertiary-container": "#003443", "on-background": "#dce3ed", "tertiary": "#81d1f0", "surface-variant": "#2e353d", "on-error": "#690005", "surface-bright": "#333a42", "surface-dim": "#0d141b", "primary-container": "#083344", "secondary": "#ffb1c3", "on-primary-fixed-variant": "#264b5d", "surface": "#0d141b", "on-tertiary-fixed-variant": "#004d62", "on-primary-container": "#779cb0", "on-primary-fixed": "#001e2b", "primary": "#a7cce1", "primary-fixed-dim": "#a7cce1", "error-container": "#93000a", "on-tertiary-fixed": "#001f29", "background": "#0d141b", "surface-container": "#192028", "surface-container-lowest": "#080f16", "on-tertiary-container": "#4ea1be", "primary-fixed": "#c2e8fe", "inverse-surface": "#dce3ed" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "gutter-sm": "0.5rem", "margin-tablet": "1.5rem", "space-xs": "0.25rem", "margin": "1rem", "space-xl": "1.5rem", "space-sm": "0.5rem", "margin-desktop": "2rem", "space-md": "0.75rem", "space-lg": "1rem", "gutter": "1rem" }, "fontFamily": { "body-lg": ["Atkinson Hyperlegible Next"], "label-lg": ["Space Grotesk"], "headline-lg-mobile": ["Space Grotesk"], "headline-lg": ["Space Grotesk"], "label-md": ["Space Grotesk"], "headline-md": ["Space Grotesk"], "body-md": ["Atkinson Hyperlegible Next"], "label-sm": ["Space Grotesk"], "body-sm": ["Atkinson Hyperlegible Next"], "headline-sm": ["Space Grotesk"], "metric-display": ["Space Grotesk"] }, "fontSize": { "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }], "headline-md": ["22px", { "lineHeight": "28px", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "metric-display": ["28px", { "lineHeight": "32px", "letterSpacing": "-0.03em", "fontWeight": "700" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.25)] pt-safe"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="Registro Oncología Logo" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrDWTdGhoyqxl6wmdbOJt68nz2SNtYKW3jHG_fiEEnwnQvrlOYrJJTshFAfGUDOJmCXf7zivFNruilcdNW-3lT2V8oz0iNC0GR2imAXiY1zPVRyXjCzyxDYZo9XlX-RE42kA1RVLKqIvw6l5b0kdCRtj2GQcVSY09sj6xWPMnyo1hrzZ_8pyp7Ll7VbWGX3NeYjM5gKv_6gDx7wclCsMHeqDca_NcVXF2PLME0YUNY82"/><div class="flex flex-col min-w-0"><span class="font-label-sm text-label-sm text-tertiary uppercase tracking-wider truncate">Registro Oncológico</span><h1 class="font-headline-sm text-headline-sm text-on-surface truncate">Calculadora Tnm</h1></div></div><div class="flex items-center gap-space-xs flex-shrink-0"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full px-margin pt-16 pb-28 bg-surface min-h-screen"><div class="flex flex-col w-full space-y-space-md">
+<!-- Progress & Clinical Context Banner -->
+<section class="bg-surface-container-low rounded-xl p-space-md shadow-sm relative overflow-hidden">
+<div class="flex items-center justify-between gap-space-xs mb-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-tertiary text-[20px]" style="font-variation-settings: 'FILL' 1;">biotech</span>
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-wider">Protocolo de Estadificación</span>
+</div>
+<span class="font-label-sm text-label-sm px-space-xs py-0.5 rounded bg-surface-container-highest text-on-surface-variant font-medium">ID: ONC-2024-8842</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Paso 2: Inmunohistoquímica y Factores Patológicos</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Determinación de fenotipo molecular, Nottingham Score y algoritmo AJCC 8va edición.</p>
+</div>
+<!-- Stepper indicator bar -->
+<div class="w-full bg-surface-container-highest h-1.5 rounded-full mt-space-md overflow-hidden flex">
+<div class="bg-tertiary h-full w-1/3"></div>
+<div class="bg-secondary-container h-full w-1/3"></div>
+<div class="bg-surface-container-highest h-full w-1/3"></div>
+</div>
+<div class="flex justify-between items-center mt-1 text-on-surface-variant">
+<span class="font-label-sm text-label-sm text-tertiary">1. Quirúrgico (Completado)</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">2. Patología (En curso)</span>
+<span class="font-label-sm text-label-sm">3. Plan Terapéutico</span>
+</div>
+</section>
+<!-- Specimen Context Strip with Clinical Photography Placeholders -->
+<section class="bg-surface-container rounded-xl p-space-sm flex items-center gap-space-md shadow-sm">
+<img class="w-16 h-16 rounded-lg object-cover flex-shrink-0" data-alt="High magnification histological stained tissue section showing breast carcinoma cells with distinct nuclei under laboratory optical microscope in a medical oncology lab with deep blue teal ambient lighting and high contrast." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSv6lnOugzuBuI4CJpsPofDuB6jaZWF3sczm6Pgg_vAnT0h9jmqEJfQMnRM_Ul9Vb9rMd98iXcESc88vFBHpYQbU_4IK3DA87xdOZ_haKdretyNbNUnSvokNe9wIYKuQXOMSSMCtWKTyAkfEiwTd3SB2dd4-uIn9-UWwjDhcHbwGifONP1XgpyTeL6A_LGZ05i9EIVJ3fxjLLeWuO6tHYdyP-xaAvnwpvD7S_i_05H"/>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm text-primary uppercase font-semibold">Espécimen: Biopsia Lumpectomía</span>
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+</div>
+<div class="font-label-md text-label-md text-on-surface truncate">Muestra N° PAT-9831-C (Mama Izquierda)</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Fijación en formol neutro tamponado al 10%</div>
+</div>
+</section>
+<!-- Interactive Form Inputs Section -->
+<form class="space-y-space-md" id="pathology-form" onsubmit="event.preventDefault();">
+<!-- Nottingham Grading Panel -->
+<div class="bg-surface-container rounded-xl p-space-md shadow-sm space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px]">view_module</span>
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="nottingham-grade">Grado Histológico de Nottingham (SBR)</label>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary">Mitosis / Túbulos / Pleomorfismo</span>
+</div>
+<div class="relative w-full">
+<select class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg p-space-sm appearance-none focus:outline-none cursor-pointer" id="nottingham-grade">
+<option value="G1">Grado 1 (Bien diferenciado - Puntaje 3-5)</option>
+<option selected="" value="G2">Grado 2 (Moderadamente diferenciado - Puntaje 6-7)</option>
+<option value="G3">Grado 3 (Pobremente diferenciado - Puntaje 8-9)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-on-surface-variant">expand_more</span>
+</div>
+</div>
+<!-- Biomarkers Matrix (ER, PR, HER2) -->
+<div class="bg-surface-container rounded-xl p-space-md shadow-sm space-y-space-md">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]">bubble_chart</span>
+<h3 class="font-label-lg text-label-lg text-on-surface">Receptores Hormonales e Inmunotinción</h3>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">ASCO/CAP Guías</span>
+</div>
+<!-- ER: Receptor de Estrógeno -->
+<div class="bg-surface-container-low rounded-lg p-space-sm space-y-space-xs">
+<div class="flex justify-between items-center">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Receptor de Estrógeno (RE)</span>
+<span class="font-label-sm text-label-sm px-space-xs py-0.5 rounded bg-secondary-container text-on-secondary-container font-semibold" id="er-status-badge">Positivo (80%)</span>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="relative">
+<select class="w-full bg-surface-container text-on-surface font-body-sm text-body-sm rounded p-space-sm appearance-none focus:outline-none" id="er-state">
+<option selected="" value="Positivo">Positivo (≥1%)</option>
+<option value="Negativo">Negativo (&lt;1%)</option>
+<option value="Bajo">Bajo Positivo (1-10%)</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 pointer-events-none text-on-surface-variant text-[16px]">expand_more</span>
+</div>
+<div class="relative flex items-center">
+<input class="w-full bg-surface-container text-on-surface font-body-sm text-body-sm rounded p-space-sm pr-7 focus:outline-none" id="er-percent" max="100" min="0" type="number" value="80"/>
+<span class="absolute right-2 font-label-sm text-label-sm text-on-surface-variant pointer-events-none">%</span>
+</div>
+</div>
+</div>
+<!-- PR: Receptor de Progesterona -->
+<div class="bg-surface-container-low rounded-lg p-space-sm space-y-space-xs">
+<div class="flex justify-between items-center">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Receptor de Progesterona (RP)</span>
+<span class="font-label-sm text-label-sm px-space-xs py-0.5 rounded bg-secondary-container text-on-secondary-container font-semibold" id="pr-status-badge">Positivo (15%)</span>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="relative">
+<select class="w-full bg-surface-container text-on-surface font-body-sm text-body-sm rounded p-space-sm appearance-none focus:outline-none" id="pr-state">
+<option selected="" value="Positivo">Positivo (≥1%)</option>
+<option value="Negativo">Negativo (&lt;1%)</option>
+<option value="Bajo">Bajo Positivo (1-10%)</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 pointer-events-none text-on-surface-variant text-[16px]">expand_more</span>
+</div>
+<div class="relative flex items-center">
+<input class="w-full bg-surface-container text-on-surface font-body-sm text-body-sm rounded p-space-sm pr-7 focus:outline-none" id="pr-percent" max="100" min="0" type="number" value="15"/>
+<span class="absolute right-2 font-label-sm text-label-sm text-on-surface-variant pointer-events-none">%</span>
+</div>
+</div>
+</div>
+<!-- HER2: Oncoproteína -->
+<div class="bg-surface-container-low rounded-lg p-space-sm space-y-space-xs">
+<div class="flex justify-between items-center">
+<span class="font-label-md text-label-md text-on-surface font-semibold">HER2 / neu (Inmunohistoquímica)</span>
+<span class="font-label-sm text-label-sm px-space-xs py-0.5 rounded bg-primary-container text-on-primary-container font-bold" id="her2-tag">1+ Negativo</span>
+</div>
+<div class="relative w-full">
+<select class="w-full bg-surface-container text-on-surface font-body-sm text-body-sm rounded p-space-sm appearance-none focus:outline-none" id="her2-select">
+<option value="0">0 (Tinción membranosa ausente)</option>
+<option selected="" value="1+">1+ (Débil, incompleta en &gt;10% de células - Negativo)</option>
+<option value="2+">2+ (Circunferencial moderada - Equívoco / FISH pendiente)</option>
+<option value="3+">3+ (Intensa y uniforme en &gt;10% de células - Positivo)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-on-surface-variant text-[18px]">expand_more</span>
+</div>
+</div>
+<!-- Ki-67 Proliferation Index -->
+<div class="bg-surface-container-low rounded-lg p-space-sm space-y-space-xs">
+<div class="flex justify-between items-center">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Índice Proliferativo Ki-67</span>
+<span class="font-label-sm text-label-sm px-space-xs py-0.5 rounded bg-secondary-container text-on-secondary-container font-bold" id="ki67-badge">25% - Alta proliferación</span>
+</div>
+<div class="flex items-center gap-space-md pt-space-xs">
+<input class="w-full h-2 bg-surface-container-highest rounded-lg appearance-none cursor-pointer accent-secondary" id="ki67-slider" max="95" min="1" type="range" value="25"/>
+<div class="w-14 text-center font-metric-display text-headline-sm text-on-surface flex-shrink-0" id="ki67-display">25%</div>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant px-0.5">
+<span>&lt; 14% (Baja)</span>
+<span>Corte St. Gallen (20%)</span>
+<span>≥ 20% (Alta)</span>
+</div>
+</div>
+</div>
+</form>
+<!-- Calculated Engine Read-Only Inset Matrix -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md shadow-md space-y-space-md relative overflow-hidden">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">lock</span>
+<span class="font-label-md text-label-md text-on-surface uppercase tracking-wide font-bold">Parámetros Calculados Automáticos</span>
+</div>
+<span class="font-label-sm text-label-sm px-space-xs py-0.5 rounded bg-primary-container text-on-primary-container font-mono">AJCC v8 / fx</span>
+</div>
+<!-- Calculated Read-Only Inset Badges -->
+<div class="grid grid-cols-1 gap-space-sm">
+<!-- pt_estadio Read-Only -->
+<div class="bg-surface-container-high rounded-lg p-space-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Estadio Patológico Final</span>
+<span class="font-headline-sm text-headline-sm text-primary font-mono tracking-tight" id="calc-stage">pT2 pN1a cM0</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Estadio Anatómico: IIB (T2: 28mm, N1a: 2 ganglios)</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="material-symbols-outlined text-primary text-[24px]">verified</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">Sincronizado</span>
+</div>
+</div>
+<!-- Subtipo Intrínseco Read-Only -->
+<div class="bg-surface-container-high rounded-lg p-space-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Subtipo Molecular Intrínseco</span>
+<span class="font-headline-sm text-headline-sm text-secondary font-bold" id="calc-subtype">Luminal B (HER2 Negativo)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant" id="calc-subtype-detail">RE (+), RP (&lt;20%), Ki-67 (≥20%), HER2 (-)</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-on-secondary-container text-[18px]">strikethrough_s</span>
+</div>
+</div>
+</div>
+<!-- Dynamic Risk Meter Card -->
+<div class="bg-surface-container rounded-lg p-space-sm space-y-space-xs">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-error text-[18px]">warning</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Riesgo Estimado de Recidiva Temprana</span>
+</div>
+<span class="font-label-md text-label-md font-bold text-secondary" id="risk-score-label">Riesgo Intermedio - Alto</span>
+</div>
+<!-- Meter Progress Bar -->
+<div class="w-full bg-surface-container-highest h-3 rounded-full overflow-hidden flex relative">
+<div class="h-full bg-gradient-to-r from-tertiary via-amber-500 to-secondary transition-all duration-300 w-[68%]" id="risk-bar"></div>
+</div>
+<div class="flex justify-between items-center pt-1 font-body-sm text-body-sm text-on-surface-variant">
+<span>Bajo (0-15%)</span>
+<span class="font-bold text-on-surface" id="risk-metric">Recurrencia a 5 años: ~24%</span>
+<span>Crítico (&gt;40%)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic pt-space-xs">
+        *Cálculo algorítmico asistido derivado del Grado 2 Nottingham, afectación ganglionar pN1a y Ki-67 de 25%.
+      </p>
+</div>
+</section>
+<!-- Specimen Micrograph & Macro Preview Grid -->
+<section class="grid grid-cols-2 gap-space-sm pt-space-xs">
+<div class="bg-surface-container rounded-lg p-space-xs overflow-hidden shadow-sm">
+<img class="w-full h-24 object-cover rounded mb-1" data-alt="Microscopic view of immunohistochemistry breast tissue slide showing nuclear staining of estrogen receptors with brown chromogen and counterstained blue nuclei in an oncology diagnostic center." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4-Q5LIuXvE3H_qFamOegPJJvPkGEZTlNZmxdPW8vJRFLo8-4TrBkc7oldZDVIizuTHDULcom9aJKyl3de1uhL-oujr3Sp62aPZwOBKsIXxHMjWbssANppX69DtGL-K7MGNg3-2-D2JW6quUEvOrIFb6jLUl03f37xQ_nDf7yJuO7QEGX6nBkVXMLjkzZ9BzXKSrEqentrmpeEaN5D7DFm7Z4u_QvpAUXyXjxL21eu"/>
+<div class="font-label-sm text-label-sm text-on-surface font-semibold truncate px-1">Tinción IHQ RE/RP</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate px-1">Células nucleadas 80%</div>
+</div>
+<div class="bg-surface-container rounded-lg p-space-xs overflow-hidden shadow-sm">
+<img class="w-full h-24 object-cover rounded mb-1" data-alt="Medical diagnostic computer display in high technology hospital depicting fluorescent in situ hybridization FISH probe test for HER2 gene amplification in dark room with teal and cyan glowing monitors." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmgEcHcRbwU_fGfRHAY1eG7SMQdXia7eiFTFs2NZJiriYhDHpJlCX25ogBjQrRl5UMhjOw0Q3IkXHdDLohAXJ-SygpYn4ta6dlM2pn5UlD67rQZwzT3HQxbCy9MjC0eJNNIP3jIlzzkrdabWTDnCxhk1orms1s7Z1H1PfSRuHwGG9bTmXIdEjD-qu7SsB_LxOP-OZYscabb_Cueyg7tYTF7MsNSRE-EyYuVWyMCLUw"/>
+<div class="font-label-sm text-label-sm text-on-surface font-semibold truncate px-1">FISH Control Negativo</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate px-1">Ratio HER2/CEP17: 1.2</div>
+</div>
+</section>
+<!-- Clinical Decision Action Area -->
+<section class="space-y-space-sm pt-space-xs">
+<button class="w-full bg-secondary-container text-on-secondary-container hover:bg-secondary hover:text-on-secondary py-space-md px-space-lg rounded-xl font-label-lg text-label-lg flex items-center justify-center gap-space-sm transition-all shadow-md active:scale-[0.99]" id="btn-save-tumor" type="button">
+<span class="material-symbols-outlined text-[22px]">save</span>
+<span>Guardar en Base de Datos tumor</span>
+</button>
+<button class="w-full bg-surface-container-high text-on-surface hover:bg-surface-container-highest py-space-md px-space-lg rounded-xl font-label-lg text-label-lg flex items-center justify-center gap-space-sm transition-all shadow-sm active:scale-[0.99]" id="btn-gen-sheet" type="button">
+<span class="material-symbols-outlined text-primary text-[22px]">description</span>
+<span>Generar Hoja Clínica (PDF / EMR)</span>
+</button>
+</section>
+<!-- Toast notification element for dynamic feedback -->
+<div class="fixed bottom-24 left-1/2 -translate-x-1/2 w-[90%] max-w-sm bg-surface-bright text-on-surface px-space-md py-space-sm rounded-xl shadow-xl flex items-center gap-space-sm opacity-0 pointer-events-none transition-all duration-300 z-50" id="action-toast">
+<span class="material-symbols-outlined text-secondary text-[22px]" id="toast-icon">check_circle</span>
+<span class="font-body-sm text-body-sm font-semibold truncate" id="toast-text">Registro patológico almacenado con éxito</span>
+</div>
+</div>
+<script>
+  (function initPathologyCalculator() {
+    const kiSlider = document.getElementById('ki67-slider');
+    const kiDisplay = document.getElementById('ki67-display');
+    const kiBadge = document.getElementById('ki67-badge');
+    const erState = document.getElementById('er-state');
+    const erPercent = document.getElementById('er-percent');
+    const erBadge = document.getElementById('er-status-badge');
+    const prState = document.getElementById('pr-state');
+    const prPercent = document.getElementById('pr-percent');
+    const prBadge = document.getElementById('pr-status-badge');
+    const her2Select = document.getElementById('her2-select');
+    const her2Tag = document.getElementById('her2-tag');
+    const nottinghamGrade = document.getElementById('nottingham-grade');
+
+    const calcSubtype = document.getElementById('calc-subtype');
+    const calcSubtypeDetail = document.getElementById('calc-subtype-detail');
+    const riskScoreLabel = document.getElementById('risk-score-label');
+    const riskBar = document.getElementById('risk-bar');
+    const riskMetric = document.getElementById('risk-metric');
+
+    function updateClinicalCalculation() {
+      const kiValue = parseInt(kiSlider.value, 10);
+      kiDisplay.textContent = kiValue + '%';
+
+      if (kiValue < 14) {
+        kiBadge.textContent = kiValue + '% - Baja proliferación';
+        kiBadge.className = 'font-label-sm text-label-sm px-space-xs py-0.5 rounded bg-primary-container text-on-primary-container font-bold';
+      } else if (kiValue < 20) {
+        kiBadge.textContent = kiValue + '% - Proliferación intermedia';
+        kiBadge.className = 'font-label-sm text-label-sm px-space-xs py-0.5 rounded bg-tertiary-container text-tertiary font-bold';
+      } else {
+        kiBadge.textContent = kiValue + '% - Alta proliferación';
+        kiBadge.className = 'font-label-sm text-label-sm px-space-xs py-0.5 rounded bg-secondary-container text-on-secondary-container font-bold';
+      }
+
+      // ER update
+      const erVal = erState.value;
+      const erP = erPercent.value;
+      erBadge.textContent = erVal + ' (' + erP + '%)';
+      if (erVal === 'Negativo') {
+        erBadge.className = 'font-label-sm text-label-sm px-space-xs py-0.5 rounded bg-surface-container-highest text-on-surface-variant font-semibold';
+      } else {
+        erBadge.className = 'font-label-sm text-label-sm px-space-xs py-0.5 rounded bg-secondary-container text-on-secondary-container font-semibold';
+      }
+
+      // PR update
+      const prVal = prState.value;
+      const prP = prPercent.value;
+      prBadge.textContent = prVal + ' (' + prP + '%)';
+      if (prVal === 'Negativo') {
+        prBadge.className = 'font-label-sm text-label-sm px-space-xs py-0.5 rounded bg-surface-container-highest text-on-surface-variant font-semibold';
+      } else {
+        prBadge.className = 'font-label-sm text-label-sm px-space-xs py-0.5 rounded bg-secondary-container text-on-secondary-container font-semibold';
+      }
+
+      // HER2 update
+      const her2 = her2Select.value;
+      if (her2 === '3+') {
+        her2Tag.textContent = '3+ Positivo';
+        her2Tag.className = 'font-label-sm text-label-sm px-space-xs py-0.5 rounded bg-secondary-container text-on-secondary-container font-bold';
+      } else if (her2 === '2+') {
+        her2Tag.textContent = '2+ Equívoco (FISH)';
+        her2Tag.className = 'font-label-sm text-label-sm px-space-xs py-0.5 rounded bg-amber-900/60 text-amber-200 font-bold';
+      } else {
+        her2Tag.textContent = her2 + ' Negativo';
+        her2Tag.className = 'font-label-sm text-label-sm px-space-xs py-0.5 rounded bg-primary-container text-on-primary-container font-bold';
+      }
+
+      // Algorithm: Subtype classification
+      const isErPos = erVal !== 'Negativo';
+      const isPrPos = prVal !== 'Negativo' && parseInt(prP, 10) >= 20;
+      const isHer2Pos = her2 === '3+';
+      const isHighKi = kiValue >= 20;
+
+      let subtype = 'Luminal B (HER2 Negativo)';
+      let detail = 'RE (+), PR (' + prP + '%), Ki-67 (' + kiValue + '%), HER2 (' + her2 + ')';
+      let riskPercent = 24;
+      let riskTier = 'Riesgo Intermedio - Alto';
+
+      if (isErPos) {
+        if (!isHer2Pos) {
+          if (isPrPos && !isHighKi) {
+            subtype = 'Luminal A';
+            riskPercent = 9;
+            riskTier = 'Riesgo Favorable / Bajo';
+          } else {
+            subtype = 'Luminal B (HER2 Negativo)';
+            riskPercent = 24;
+            riskTier = 'Riesgo Intermedio - Alto';
+          }
+        } else {
+          subtype = 'Luminal B (HER2 Positivo / Triple Positivo)';
+          riskPercent = 32;
+          riskTier = 'Riesgo Alto (Candidato Trastuzumab)';
+        }
+      } else {
+        if (isHer2Pos) {
+          subtype = 'HER2 Enriquecido Puro';
+          riskPercent = 35;
+          riskTier = 'Riesgo Elevado';
+        } else {
+          subtype = 'Triple Negativo (Basal-Like)';
+          riskPercent = 42;
+          riskTier = 'Riesgo Crítico / Alta Quimiosensibilidad';
+        }
+      }
+
+      // Nottingham modifier
+      const grade = nottinghamGrade.value;
+      if (grade === 'G3') {
+        riskPercent = Math.min(60, riskPercent + 8);
+      } else if (grade === 'G1') {
+        riskPercent = Math.max(5, riskPercent - 5);
+      }
+
+      calcSubtype.textContent = subtype;
+      calcSubtypeDetail.textContent = detail;
+      riskScoreLabel.textContent = riskTier;
+      riskMetric.textContent = 'Recurrencia estimada a 5 años: ~' + riskPercent + '%';
+      riskBar.style.width = Math.min(100, (riskPercent / 50) * 100) + '%';
+    }
+
+    // Attach listeners
+    kiSlider.addEventListener('input', updateClinicalCalculation);
+    erState.addEventListener('change', updateClinicalCalculation);
+    erPercent.addEventListener('input', updateClinicalCalculation);
+    prState.addEventListener('change', updateClinicalCalculation);
+    prPercent.addEventListener('input', updateClinicalCalculation);
+    her2Select.addEventListener('change', updateClinicalCalculation);
+    nottinghamGrade.addEventListener('change', updateClinicalCalculation);
+
+    // Initial run
+    updateClinicalCalculation();
+
+    // Feedback toasts
+    const toast = document.getElementById('action-toast');
+    const toastText = document.getElementById('toast-text');
+    const toastIcon = document.getElementById('toast-icon');
+
+    function triggerToast(message, icon) {
+      toastText.textContent = message;
+      toastIcon.textContent = icon;
+      toast.classList.remove('opacity-0', 'pointer-events-none');
+      toast.classList.add('opacity-100');
+      setTimeout(() => {
+        toast.classList.add('opacity-0', 'pointer-events-none');
+        toast.classList.remove('opacity-100');
+      }, 2500);
+    }
+
+    document.getElementById('btn-save-tumor').addEventListener('click', () => {
+      triggerToast('Registro patológico guardado en la base de datos tumoral.', 'check_circle');
+    });
+
+    document.getElementById('btn-gen-sheet').addEventListener('click', () => {
+      triggerToast('Generando Hoja Clínica consolidada (PDF)...', 'cloud_download');
+    });
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.35)]" data-active-classes="text-primary bg-primary-container/40"><div class="flex justify-around items-center h-20 px-gutter-sm"><a class="flex flex-col items-center justify-center gap-space-xs min-w-[64px] min-h-[48px] py-space-xs px-space-sm rounded-xl text-on-surface-variant transition-colors hover:text-on-surface" data-path="pacientes" href="#"><span class="material-symbols-outlined text-[24px]">format_list_bulleted</span><span class="font-label-sm text-label-sm">Pacientes</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[64px] min-h-[48px] py-space-xs px-space-sm rounded-xl text-on-surface-variant transition-colors hover:text-on-surface" data-path="nuevo-registro" href="#"><span class="material-symbols-outlined text-[24px]">add_circle</span><span class="font-label-sm text-label-sm">Nuevo</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-space-xs min-w-[64px] min-h-[48px] py-space-xs px-space-sm rounded-xl transition-colors text-primary bg-primary-container/40" data-path="calculadora-tnm" href="#"><span class="material-symbols-outlined text-[24px]">analytics</span><span class="font-label-sm text-label-sm">TNM</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[64px] min-h-[48px] py-space-xs px-space-sm rounded-xl text-on-surface-variant transition-colors hover:text-on-surface" data-path="reportes" href="#"><span class="material-symbols-outlined text-[24px]">bar_chart</span><span class="font-label-sm text-label-sm">Reportes</span></a></div></nav></body></html>

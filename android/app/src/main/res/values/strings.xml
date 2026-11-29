@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Registro de Tumores de Mama</string>
+    <string name="app_subtitle">Vigilancia Oncológica y Riesgo de Recidiva</string>
+    <string name="login_error_generic">Usuario, contraseña o rol incorrectos.</string>
+    <string name="session_expired">Sesión expirada. Ingrese nuevamente.</string>
+    <string name="network_error">Sin conexión con el servidor clínico. Verifique su red.</string>
+    <string name="risk_disclaimer">Estimación de apoyo e investigación; no sustituye el juicio clínico.</string>
+    <string name="biometric_prompt_title">Desbloqueo Clínico Seguro</string>
+    <string name="biometric_prompt_subtitle">Confirme su identidad para reanudar la sesión médica</string>
+    <string name="inactivity_locked_title">Sesión bloqueada por inactividad</string>
+    <string name="inactivity_locked_desc">Por seguridad de los datos clínicos, han transcurrido 5 minutos sin actividad.</string>
+</resources>

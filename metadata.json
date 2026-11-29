@@ -1,0 +1,6 @@
+{
+  "name": "Registro de Tumores de Mama",
+  "description": "Sistema clínico oncológico para el registro de tumores de mama, estadificación TNM y estimación de riesgo de recidiva a 10 años.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
